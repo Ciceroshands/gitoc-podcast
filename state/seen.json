@@ -32,5 +32,7 @@
     "https://globalinitiative.net/announcements/eco-solve-mid-project-evaluation-report/",
     "https://globalinitiative.net/announcements/usp-gitoc-academic-cooperation/"
   ],
-  "failures": {}
+  "failures": {
+    "https://globalinitiative.net/analysis/inequality-organized-crime-mekong-gedsi/": 1
+  }
 }
