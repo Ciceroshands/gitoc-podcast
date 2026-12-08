@@ -33,5 +33,7 @@
     "https://globalinitiative.net/announcements/eco-solve-mid-project-evaluation-report/",
     "https://globalinitiative.net/announcements/usp-gitoc-academic-cooperation/"
   ],
-  "failures": {}
+  "failures": {
+    "https://globalinitiative.net/analysis/mexicos-balancing-act-on-organized-crime/": 1
+  }
 }
