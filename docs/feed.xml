@@ -6,13 +6,33 @@
     <atom:link href="https://ciceroshands.github.io/gitoc-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:50:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:06:15 +0000</lastBuildDate>
     <itunes:author>Private feed</itunes:author>
     <itunes:summary>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</itunes:summary>
     <itunes:image href="https://ciceroshands.github.io/gitoc-podcast/cover.png"/>
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Unpacking GI-TOC's Whistleblowing Policy</title>
+      <description>Maya and Daniel examine the formal Whistleblowing Policy established by the Global Initiative Against Transnational Organized Crime. They break down who can report, the precise scope of protected disclosures, the investigative architecture, and how the organization balances confidentiality and accountability.
+
+Original report: https://globalinitiative.net/analysis/mexicos-balancing-act-on-organized-crime/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel examine the formal Whistleblowing Policy established by the Global Initiative Against Transnational Organized Crime. They break down who can report, the precise scope of protected disclosures, the investigative architecture, and how the organization balances confidentiality and accountability.
+
+Original report: https://globalinitiative.net/analysis/mexicos-balancing-act-on-organized-crime/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/mexicos-balancing-act-on-organized-crime/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/mexicos-balancing-act-on-organized-crime/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:06:04 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261209-488eac/2026-12-09-mexico-s-balancing-act-on-organized-crime.mp3" length="6558336" type="audio/mpeg"/>
+      <itunes:duration>0:13:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Unpacking Organized Crime in the Mekong through a GEDSI Lens</title>
       <description>Maya and Daniel examine a groundbreaking November 2026 report from the Global Initiative Against Transnational Organized Crime (GI-TOC). They explore how gender, disability, ethnicity, and social exclusion shape organized crime dynamics across Cambodia, Laos, Thailand, and Vietnam, challenging standard victim-offender binaries and revealing critical blind spots in regional law enforcement and justice responses.
