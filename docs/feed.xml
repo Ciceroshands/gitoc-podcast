@@ -6,13 +6,53 @@
     <atom:link href="https://ciceroshands.github.io/gitoc-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:50:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:42:45 +0000</lastBuildDate>
     <itunes:author>Private feed</itunes:author>
     <itunes:summary>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</itunes:summary>
     <itunes:image href="https://ciceroshands.github.io/gitoc-podcast/cover.png"/>
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Mekong Risk Monitor: Convergence, Dispersal, and the New Illicit Economy</title>
+      <description>Maya and Daniel examine Issue No. 4 of the Mekong Risk Monitor by the Global Initiative Against Transnational Organized Crime. They discuss synthetic drug production moving into Karen State, virtual kidnappings in Vietnam, online gambling workarounds in Cambodia, cross-border smuggling dynamics in Thailand's deep south, and commercial surrogacy hubs in northern Laos.
+
+Original report: https://globalinitiative.net/analysis/mekong-risk-monitor-4/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel examine Issue No. 4 of the Mekong Risk Monitor by the Global Initiative Against Transnational Organized Crime. They discuss synthetic drug production moving into Karen State, virtual kidnappings in Vietnam, online gambling workarounds in Cambodia, cross-border smuggling dynamics in Thailand's deep south, and commercial surrogacy hubs in northern Laos.
+
+Original report: https://globalinitiative.net/analysis/mekong-risk-monitor-4/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/mekong-risk-monitor-4/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/mekong-risk-monitor-4/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:35:42 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261216-6d67aa/2026-12-16-mekong-risk-monitor-4-how-cyber-scams-connect-illi.mp3" length="7988833" type="audio/mpeg"/>
+      <itunes:duration>0:16:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Inside GI-TOC's Whistleblowing Framework</title>
+      <description>Maya and Daniel examine the formal Whistleblowing Policy released by the Global Initiative Against Transnational Organized Crime. They break down the policy's defined grounds for reporting, its intake and screening protocols, and the governance mechanisms safeguarding whistleblowers.
+
+Original report: https://globalinitiative.net/analysis/the-fall-of-port-au-prince/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel examine the formal Whistleblowing Policy released by the Global Initiative Against Transnational Organized Crime. They break down the policy's defined grounds for reporting, its intake and screening protocols, and the governance mechanisms safeguarding whistleblowers.
+
+Original report: https://globalinitiative.net/analysis/the-fall-of-port-au-prince/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/the-fall-of-port-au-prince/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/the-fall-of-port-au-prince/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:42:28 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261216-35b92b/2026-12-16-how-gang-violence-has-reshaped-haiti-s-capital.mp3" length="6649451" type="audio/mpeg"/>
+      <itunes:duration>0:13:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Unpacking the Western Cape Gang Monitor: Fragmentation, Floor-Crossing, and Global Links</title>
       <description>Maya and Daniel break down Issue 11 of the Global Initiative Against Transnational Organized Crime's Western Cape Gang Monitor. They explore the surge in gang violence across 2026, driven by member defections, the aggressive expansion of the Fancy Boys, rural spillover, and deep institutional rot within state law enforcement.
