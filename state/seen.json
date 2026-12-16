@@ -15,6 +15,7 @@
     "https://globalinitiative.net/analysis/gangs-gender-based-violence-south-africa/",
     "https://globalinitiative.net/analysis/gitoc-untoc-cop13/",
     "https://globalinitiative.net/analysis/global-organized-crime-index-2025-eastern-and-southeastern-asia-overview/",
+    "https://globalinitiative.net/analysis/haiti-gang-disengagement-reintegration/",
     "https://globalinitiative.net/analysis/human-smuggling-and-trafficking-in-north-africa-and-the-sahel-2026/",
     "https://globalinitiative.net/analysis/illicit-gold-global-markets/",
     "https://globalinitiative.net/analysis/illicit-gold-guyana-suriname/",
@@ -30,10 +31,13 @@
     "https://globalinitiative.net/analysis/the-business-of-war-illicit-economies-sahel/",
     "https://globalinitiative.net/analysis/waste-and-pollution-crime-europe/",
     "https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-10/",
+    "https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-11/",
     "https://globalinitiative.net/analysis/who-will-protect-the-upcoming-elections-from-criminal-networks/",
     "https://globalinitiative.net/announcements/calling-innovative-proposals-to-combat-organized-crime-in-the-mekong/",
     "https://globalinitiative.net/announcements/eco-solve-mid-project-evaluation-report/",
     "https://globalinitiative.net/announcements/usp-gitoc-academic-cooperation/"
   ],
-  "failures": {}
+  "failures": {
+    "https://globalinitiative.net/analysis/the-fall-of-port-au-prince/": 1
+  }
 }

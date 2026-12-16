@@ -6,13 +6,53 @@
     <atom:link href="https://ciceroshands.github.io/gitoc-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:04:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:50:15 +0000</lastBuildDate>
     <itunes:author>Private feed</itunes:author>
     <itunes:summary>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</itunes:summary>
     <itunes:image href="https://ciceroshands.github.io/gitoc-podcast/cover.png"/>
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Unpacking the Western Cape Gang Monitor: Fragmentation, Floor-Crossing, and Global Links</title>
+      <description>Maya and Daniel break down Issue 11 of the Global Initiative Against Transnational Organized Crime's Western Cape Gang Monitor. They explore the surge in gang violence across 2026, driven by member defections, the aggressive expansion of the Fancy Boys, rural spillover, and deep institutional rot within state law enforcement.
+
+Original report: https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-11/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel break down Issue 11 of the Global Initiative Against Transnational Organized Crime's Western Cape Gang Monitor. They explore the surge in gang violence across 2026, driven by member defections, the aggressive expansion of the Fancy Boys, rural spillover, and deep institutional rot within state law enforcement.
+
+Original report: https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-11/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-11/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-11/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:44:23 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261216-3b70fa/2026-12-16-western-cape-gang-monitor-issue-11-2026-in-review.mp3" length="7837339" type="audio/mpeg"/>
+      <itunes:duration>0:16:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Inside GI-TOC's Whistleblowing Framework</title>
+      <description>Maya and Daniel break down the Global Initiative Against Transnational Organized Crime's newly published Whistleblowing policy. They examine the scope of covered misconduct, the dual reporting paths between internal board leadership and an independent hotline, and the strict investigation and anti-retaliation protections safeguarding the organization's integrity.
+
+Original report: https://globalinitiative.net/analysis/haiti-gang-disengagement-reintegration/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel break down the Global Initiative Against Transnational Organized Crime's newly published Whistleblowing policy. They examine the scope of covered misconduct, the dual reporting paths between internal board leadership and an independent hotline, and the strict investigation and anti-retaliation protections safeguarding the organization's integrity.
+
+Original report: https://globalinitiative.net/analysis/haiti-gang-disengagement-reintegration/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/haiti-gang-disengagement-reintegration/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/haiti-gang-disengagement-reintegration/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:50:01 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261216-7c9532/2026-12-16-rethinking-disengagement-from-gangs-in-haiti.mp3" length="5924710" type="audio/mpeg"/>
+      <itunes:duration>0:12:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Unpacking GI-TOC's Whistleblowing Framework</title>
       <description>Maya and Daniel examine the formal Whistleblowing Policy released by the Global Initiative Against Transnational Organized Crime (GI-TOC). They break down the scope of reportable misconduct, the procedural safeguards for whistleblowers, the designated reporting channels, and how the organization balances confidentiality with investigative rigor.
