@@ -6,13 +6,33 @@
     <atom:link href="https://ciceroshands.github.io/gitoc-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:15:57 +0000</lastBuildDate>
     <itunes:author>Private feed</itunes:author>
     <itunes:summary>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</itunes:summary>
     <itunes:image href="https://ciceroshands.github.io/gitoc-podcast/cover.png"/>
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Crime at a Crossroads: The 2025 Global Organized Crime Index</title>
+      <description>Maya and Daniel break down the 2025 Global Organized Crime Index from the Global Initiative Against Transnational Organized Crime. They explore how illicit economies are restructuring into a drug duopoly, the rapid surge in financial and cybercrimes, the expanding role of foreign and private sector actors, and why resilience systems are facing unprecedented strain.
+
+Original report: https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel break down the 2025 Global Organized Crime Index from the Global Initiative Against Transnational Organized Crime. They explore how illicit economies are restructuring into a drug duopoly, the rapid surge in financial and cybercrimes, the expanding role of foreign and private sector actors, and why resilience systems are facing unprecedented strain.
+
+Original report: https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:15:30 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261217-c65aff/2026-12-17-crime-with-a-money-back-guarantee.mp3" length="9419496" type="audio/mpeg"/>
+      <itunes:duration>0:19:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Mekong Risk Monitor: Convergence, Dispersal, and the New Illicit Economy</title>
       <description>Maya and Daniel examine Issue No. 4 of the Mekong Risk Monitor by the Global Initiative Against Transnational Organized Crime. They discuss synthetic drug production moving into Karen State, virtual kidnappings in Vietnam, online gambling workarounds in Cambodia, cross-border smuggling dynamics in Thailand's deep south, and commercial surrogacy hubs in northern Laos.

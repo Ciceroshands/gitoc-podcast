@@ -1,0 +1,195 @@
+{
+  "source": "https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/",
+  "title": "Crime at a Crossroads: The 2025 Global Organized Crime Index",
+  "summary": "Maya and Daniel break down the 2025 Global Organized Crime Index from the Global Initiative Against Transnational Organized Crime. They explore how illicit economies are restructuring into a drug duopoly, the rapid surge in financial and cybercrimes, the expanding role of foreign and private sector actors, and why resilience systems are facing unprecedented strain.",
+  "turns": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to the podcast. Today, we are digging into a major new release from the Global Initiative Against Transnational Organized Crime, or GI-TOC. It is their flagship publication: the Global Organized Crime Index 2025, subtitled Crime at a crossroads."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And if you work in foreign policy, international security, law enforcement, or financial regulation, this report is essential reading. It represents five years of accumulated data across three iterations: 2021, 2023, and now 2025. It covers all 193 UN member states."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right, and having that five-year horizon really allows GI-TOC to look past short-term noise and show what they call points of inflection. The overarching argument is that organized crime is not just expanding numerically. It is fundamentally reorganizing, embedding itself into licit systems, and shifting toward non-violent, technologically driven operations that are much harder to detect and disrupt."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "The phrase that jumped out at me immediately in the director's message from Mark Shaw was that organized crime is exploiting the rules-based order, especially as states retreat into unilateralism. Before we get into resilience and governance, let us start with the markets themselves. Where is the biggest tectonic shift happening?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The most dramatic market story is what the authors describe as a shift to a duopoly in global drug trafficking. The two commodities driving that are synthetic drugs and cocaine. Meanwhile, the more traditional markets, specifically heroin and to an extent cannabis, are losing ground or facing structural shifts."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Let us break down those numbers. Looking at the scores from 2021 to 2025, cocaine moved from 4.52 to 4.89, which is an increase of 0.37 points. Synthetic drugs climbed even faster, going from 4.62 in 2021 all the way to 5.14 in 2025, a 0.52 increase. The report notes that synthetics registered the largest year-on-year increase of any criminal market since 2021, second only to financial crimes since 2023."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And what is fascinating is how fundamentally different their operational models are. Cocaine remains geographically locked in terms of primary cultivation and production. It requires specialized cartels that exert territorial control over smuggling routes and ports. That is why South America sits at an astonishing 8.42 score for cocaine, followed by Central America at 7.94 and the Caribbean at 6.81. But the report points out that cocaine flows into Western Europe, which scores 6.05, and through West Africa, which scores 6.67, have surged dramatically."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Whereas synthetic drugs are entirely decentralized. You do not need specific soil or climate. A clandestine lab can be set up right next to consumer hubs using legal precursor chemicals that are sold openly on commercial retail markets. That drastically cuts production barriers and transport costs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The report highlights that synthetic drugs exert significant to severe influence in about fifty percent of countries studied, with seventy-seven out of 193 seeing their markets expand since 2023. Look at the regional scores for synthetics: North America leads at 7.75, Western Asia is at 7.54, driven heavily by Captagon, and South-eastern Asia is at 7.41 with massive methamphetamine production. Then you have Australia and New Zealand at 6.75, and synthetic pharmaceuticals like tramadol expanding across West and Central Africa, alongside dangerous nitazenes surfacing in Europe."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And on the flip side, heroin recorded the steepest decline of all criminal markets between 2023 and 2025, dropping by 0.31 points from 4.08 down to 3.77. It is now ranked as the least pervasive criminal market globally in the Index."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Though the report cautions that this does not mean heroin has vanished. It is still elevated in Asia, where the continental average sits at 5.28. But the 2022 poppy ban in Afghanistan has triggered diminishing supply, falling purity, and rising prices in Europe, which the authors warn could accelerate substitution with far more lethal synthetic opioids. Meanwhile, cannabis is still technically the most pervasive drug market at 5.19, but it dropped from 5.34 in 2023, largely because widespread legalization and decriminalization are shifting transactions into regulated legal markets."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Which brings us to the second major theme of the report: the surge of non-violent organized crime, specifically financial crimes and cyber-dependent crimes. This was one of the most eye-opening sections."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It really was. Financial crimes scored 6.21 globally in 2025, making it the most pervasive criminal market in the entire world. It expanded by 0.24 points since 2023, which is the largest increase across all fifteen criminal markets measured. It is the only market consistently ranked among the top five across every single continent, taking the number one spot in both Africa and Europe."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And the report makes an important distinction here. We often equate organized crime with street-level violence, like arms trafficking or extortion. But financial crimes encompass everything from tax evasion, price misinvoicing, and embezzlement to sophisticated cyber-enabled frauds, like business email compromise and mass marketing schemes. Seventy-eight countries saw their financial crime scores worsen since 2023."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And cyber-dependent crimes, while having a lower global average of 4.65, saw an increase across eighteen of the twenty-two regions analyzed. That is more regions worsening than in any other criminal category. It scores 7.50 in both North America and Australia and New Zealand, 6.50 in Eastern Asia, and 6.41 in South-eastern Asia."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And it completely challenges conventional thinking about geography. You have source countries and target countries scoring almost identically. The report cites INTERPOL estimates showing the annual financial cost of cybercrime now rivals the GDP of major world economies. But here is the paradox Maya: the report mentions that these crimes are often categorized as non-violent, yet they create tremendous devastation."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right, and sometimes they directly intersect with extreme violence. The report brings up the horrific reality of the scam compounds in South-eastern Asia, particularly in Myanmar. Thousands of people are lured with fraudulent job offers, trafficked across borders into fortified compounds, hotels, and repurposed casinos, and then subjected to physical torture and sexual abuse while being forced to run online financial scams targeting people across the globe. So non-violent digital crime on the consumer end is actually fueled by brutal human exploitation on the operational end."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Another alarming finding in that section is the correlation analysis between financial and cyber crimes and overall resilience. What did the data show there?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That was striking. The statistical analysis showed a correlation coefficient of negative 0.24 between financial crimes and resilience, and positive 0.32 between cyber-dependent crimes and resilience. Essentially, traditional resilience frameworks in the criminal justice and political sectors are having virtually no disruptive impact on these markets. In fact, advanced nations like Denmark and Sweden score 6.50 on cyber-dependent crimes despite boasting high resilience scores of 8.21 and 7.38."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Because existing laws, police forces, and border controls were designed for tangible physical contraband, not intangible digital platforms, cryptocurrencies, and off-the-shelf commercial malware. Now, what about the markets that are intrinsically violent? Extortion and arms trafficking?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Both recorded marginal global decreases: extortion dropped 0.10 to 3.92, and arms trafficking dipped 0.02 to 5.19. But the authors are very clear that this does not mean violence is disappearing. Instead, we are seeing localized divergence. For instance, in Central Africa, the regional average for arms trafficking fell slightly, but the Democratic Republic of Congo and Chad both jumped by 0.50 points, largely driven by regional volatility and spillover from the war in Sudan. In contrast, countries like Gabon and Equatorial Guinea improved their arms monitoring."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And in many places, extortion groups are shifting away from overt street violence to infiltrate political institutions and corporate structures through fraud and corruption, lowering their profile to avoid law enforcement crackdowns, even though severe violence remains rampant in parts of Central and South America. Let us turn to the third focus area: the trade in counterfeit goods. Why does the report say counterfeiting is at a crossroads?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Because counterfeiting has evolved from fake designer handbags into an industrialized, structural feature of the global economy. It rose from 4.98 in 2023 to 5.09 in 2025. The report cites OECD and EUIPO estimates valuing global trade in fake goods at 467 billion dollars in 2021, with Corsearch projections estimating it could hit 1.79 trillion dollars by 2030."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And the drivers here are deeply tied to macroeconomic shocks. The report connects the surge directly to post-pandemic supply chain issues, inflation, and the World Bank's projection of slowing global economic growth to just 2.3 percent in 2025. When household purchasing power collapses, consumers seek cheap alternatives as a coping mechanism."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly, and criminal groups use AI to produce packaging, set up online e-commerce fronts, and accept crypto payments. Where it becomes critical for public health is in counterfeit pharmaceuticals. Western Asia and South-eastern Asia both tie for the highest regional score at 6.32, driven by widespread trade in fake medicines. But the fastest increases since 2023 happened in advanced economies: North America rose by 0.50 points to 5.50, and Australia and New Zealand jumped 0.50 points to 2.50. A survey from May 2025 cited in the report showed that one in eight Australians admitted to buying counterfeit luxury goods from Chinese manufacturers."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And crucially, the report notes that trade in counterfeit goods has the highest statistical correlation with other criminal markets globally, at a coefficient of 0.84. If a country has high counterfeiting, it almost certainly has high levels of other organized crimes sharing the same smuggling routes and financial networks."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Now, let us talk about the actors executing all this. The report categorizes five actor types: mafia-style groups, criminal networks, state-embedded actors, foreign actors, and private sector actors. What do the numbers say about who is expanding most rapidly?"
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Foreign criminal actors registered the sharpest overall increase across the five years, climbing 0.40 points between 2021 and 2025, and 0.14 since 2023, reaching a global average of 5.68. West Africa had the highest score in the world for foreign actors at 6.67, followed closely by South-eastern Asia at 6.64."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The report highlights the pragmatic, transactional nature of these foreign networks. Take Balkan groups: they do not try to control an entire supply chain. They partner with Latin American cartels, West African intermediaries, and European distribution syndicates. You also have Chinese actors embedded in illegal logging and mining in West Africa, alongside the Africa Corps, formerly known as the Wagner Group, which operates under the guise of security assistance while engaging in looting and smuggling. And in the Sahel, groups like JNIM and Islamic State Sahel Province tax traffickers and control routes."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Meanwhile, the private sector is the fastest-growing actor category between 2023 and 2025, jumping 0.13 points to 4.89 globally, led by Western Asia at 6.43. Businesses are not just victims; they are critical enablers, providing logistics, legal shielding, and financial channels to launder illicit profits into real estate and legitimate enterprises."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yet despite these gains, state-embedded actors remain the single most pervasive criminal actor category globally, scoring 6.04 out of 10. They sit right at the center of the organized crime ecosystem."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And that leads us directly into section two's analysis of resilience. This is perhaps the most sobering part of the 2025 Index. While criminal markets are diversifying, global resilience has actually plateaued or slightly declined, sitting at an average of 4.78."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yes, down 0.03 points since 2023. Historically, international cooperation was the crown jewel of resilience, consistently the highest-performing indicator. It scored 5.68 in 2021, rose to 5.87 in 2023, but in 2025 it crept up by just 0.03 points to 5.90, suggesting it has hit a ceiling. The report attributes this to rising geopolitical fragmentation and retreats from multilateralism."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "The report gives very specific examples of that retreat: Russia withdrawing from the European Convention on Human Rights and revoking its ratification of the Comprehensive Nuclear-Test-Ban Treaty, dropping its score to 3.0. Nicaragua exiting the OAS in late 2023, scoring 2.0. And Burkina Faso, Mali, and Niger coordinating their withdrawal from ECOWAS in early 2024. That move dragged West Africa's cooperation score down by 0.27 points, with Niger falling two full points to 3.50, and Burkina Faso falling 1.50 points to 3.50."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And at the same time, the judicial system and detention indicator recorded the sharpest single drop of all twelve resilience indicators in 2025, falling 0.12 points to 4.42. The correlation between state-embedded actors and judicial capacity is negative 0.79. That is an enormous statistical link. When state officials are complicit in organized crime, courts lose independence, prosecutors face political pressure, and prisons become operational command centers for incarcerated gang leaders."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Which brings us to section three, where the authors introduce two really innovative analytical tools: the vulnerability matrix with predictive forecasting, and a difference-in-differences causal analysis. How does that matrix work?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The vulnerability matrix plots all 193 countries into four quadrants based on criminality and resilience. The ideal quadrant is low criminality and high resilience, which currently holds forty-six countries, or roughly 24 percent of states. High criminality and low resilience contains sixty-six countries, about 34 percent, trapped in vicious cycles where crime suppresses governance."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And GI-TOC identified twenty-one countries that have the shortest statistical distance to cross into that benchmark low-criminality, high-resilience quadrant. But when they ran their four-year predictive model out to 2029, what did they find?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "They found that six of those twenty-one countries, or 28.6 percent, are actually projected to see their criminality scores increase by 2029. Those six are marked with an asterisk in the report: Qatar, Botswana, Bulgaria, Oman, the United Kingdom, and the United States. And for the other fifteen, the projected declines in criminality are tiny, averaging just negative 0.24 points. In short, current status-quo interventions are failing to produce meaningful reductions in crime."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That is a critical reality check. But the report does offer an evidence-based roadmap out of this trap through their difference-in-differences, or DiD, analysis. They treated state-embedded actors as the primary obstacle to resilience and tested the impact of the twelve resilience indicators."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the results were fascinating. Across the data, a one-point increase in resilience corresponds to an average 1.80-point decline in state-embedded actors. And a one-point decline in state-embedded actors leads to a 0.14-point decrease in the criminal markets average. So an increase of two points in resilience drops state-embedded actors by 3.60 points, which knocks nearly half a point, 0.49, off criminal markets."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And out of the twelve indicators, eight showed statistically significant negative effects on state-embedded actors. Prevention was the strongest at negative 0.28, followed by victim and witness support at negative 0.27, judicial system and detention at negative 0.24, anti-money laundering at negative 0.23, economic regulatory capacity at negative 0.22, political leadership at negative 0.20, transparency and accountability at negative 0.19, and national policies and laws at negative 0.17."
+    },
+    {
+      "speaker": "Maya",
+      "text": "While the other four indicators—territorial integrity, international cooperation, law enforcement, and non-state actors—did not show individually significant standalone effects, the authors stress they function as vital amplifiers. Specifically, their Conditional Marginal Effects analysis showed that when civil society participation is high, as measured by V-Dem data, the positive impact of resilience reforms on reducing state-embedded criminality is dramatically amplified."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Which leads directly into the recommendations in section four. Instead of pursuing reactionary, heavy-handed crackdowns that often do nothing to change underlying dynamics, governments need targeted, institutional reforms: bolstering judicial autonomy, protecting whistleblowers, closing financial regulatory gaps, and empowering civil society and investigative media as lines of defense against state capture."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And above all, recognizing the warning signs. The report urges policymakers to track inflection points: the displacement of old drugs by synthetics, the migration of physical illicit markets onto digital encrypted rails, and the growing operational alliances between foreign networks and private business facilitators."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "As we look ahead, the report notes that GI-TOC will be releasing five follow-up continental briefs to dive deeper into these regional nuances. For anyone navigating international security, the 2025 Global Organized Crime Index provides both a clear-eyed mirror of our current vulnerabilities and a rigorous empirical compass for where policy must head."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That is all for today's episode. Thank you for listening, and be sure to check out the full report and data set at ocindex.net."
+    }
+  ]
+}
