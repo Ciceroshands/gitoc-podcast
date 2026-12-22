@@ -12,6 +12,7 @@
     "https://globalinitiative.net/analysis/cop13-backs-a-landmark-protocol-on-environmental-crimes-but-the-toughest-negotiations-lie-ahead/",
     "https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/",
     "https://globalinitiative.net/analysis/crimen-organizado-respuesta-estatal-guatemala/",
+    "https://globalinitiative.net/analysis/eu-sanctions-organized-crime/",
     "https://globalinitiative.net/analysis/european-drug-trends-monitor-1/",
     "https://globalinitiative.net/analysis/gangs-gender-based-violence-south-africa/",
     "https://globalinitiative.net/analysis/gitoc-untoc-cop13/",
@@ -40,5 +41,7 @@
     "https://globalinitiative.net/announcements/eco-solve-mid-project-evaluation-report/",
     "https://globalinitiative.net/announcements/usp-gitoc-academic-cooperation/"
   ],
-  "failures": {}
+  "failures": {
+    "https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/": 1
+  }
 }

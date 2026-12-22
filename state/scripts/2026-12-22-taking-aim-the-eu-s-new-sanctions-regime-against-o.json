@@ -1,0 +1,219 @@
+{
+  "source": "https://globalinitiative.net/analysis/eu-sanctions-organized-crime/",
+  "title": "Targeting the Syndicates: How Sanctions Went After Organized Crime",
+  "summary": "Maya and Daniel explore a major report from the Global Initiative Against Transnational Organized Crime on the global evolution of targeted sanctions against criminal networks. They break down how tools originally built for rogue states became weapons against cartels, gangs, and corrupt elites across the US, UN, EU, and UK, and why the system is straining under its own legal and political weight.",
+  "turns": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome back to the podcast. Today we are diving into a comprehensive research report from the Global Initiative Against Transnational Organized Crime, or GI-TOC, titled Convergence Zone: The Evolution of Targeted Sanctions Usage Against Organized Crime. It is written by Matt Herbert and Lucia Bird Ruiz-Benitez de Lugo."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And if you track international security, illicit financial flows, or sanctions policy, this report is really timely. For decades, when people heard the word sanctions, they pictured comprehensive trade embargoes against entire countries like Iraq in the nineties. But today, sanctions lists are filled with drug cartel kingpins, human smugglers, corrupt officials, and even private military outfits."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The report traces how targeted sanctions, which freeze assets and ban travel for specific individuals and entities, evolved from a niche counter-drug mechanism in Washington into a widespread tool used by the US, the UN, the European Union, and post-Brexit Britain."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "What really caught my attention right off the bat is that this did not happen through one single, unified global strategy. The authors describe it more like an intersection of distinct trends. How did that convergence actually happen?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The authors identify three main drivers. First, starting in the mid-1980s, governments began treating serious organized crime not merely as a domestic criminal justice issue, but as an explicit national security threat. Second, especially at the UN level, there was a growing realization that illicit economies directly fuel armed conflict, whether it is blood diamonds in Sierra Leone, timber and coltan in the DRC, or oil smuggling in Libya. And third, there has been a normative shift linking crime and corruption directly to human rights violations."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Let us start with the United States, because the report makes clear that Washington is by far the pioneer and the heaviest user of these measures."
+    },
+    {
+      "speaker": "Maya",
+      "text": "By a mile. In fact, the US chapter in the report is significantly longer because the US was ten to fifteen years ahead of everyone else. It started under President Reagan with a 1986 directive framing South American cocaine trafficking as a national security risk. Then the Clinton administration took a decisive step in 1995 with Executive Order 12978, which established the first financial sanctions regime specifically aimed at criminal actors, specifically the Cali cartel in Colombia."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And that wasn't just a travel ban. That order blocked all property and financial transactions with a US nexus and applied to any entity where a designated person held at least a fifty percent stake."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And it was paired with Presidential Decision Directive 42, which gave the Secretary of State authority to deny visas to transnational criminals and their family members. Then in 1999, Congress took that model global by passing the Foreign Narcotics Kingpin Designation Act. That shifted US policy from country-specific drug sanctions to a thematic, worldwide tool."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And the Kingpin Act also introduced Tier II or derivative designations, right? Meaning anyone materially assisting or providing financial support to a cartel figure could also be sanctioned, even if they were halfway around the world."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. That laid the groundwork for what we know as secondary sanctions, leveraging the global dominance of the US dollar and New York banks. Non-US financial institutions were essentially forced to choose between doing business with sanctioned traffickers or losing access to the US dollar financial system. The numbers in the report show just how aggressively that authority was used. Under the Kingpin Act alone, Castellum.ai data cited in the report shows one thousand four hundred and sixty-eight designations as of June 2023."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That is an astonishing number compared to anyone else. And it did not stop at narcotics. How did the US expand into broader transnational crime?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "In 2011, the Obama administration issued Executive Order 13581, which targeted significant transnational criminal organizations more broadly. That was used to designate groups like MS-13, the Japanese Yakuza, the Camorra, and later the Zhao Wei network operating out of the Golden Triangle in Laos. And just in January 2023, the Biden administration used that exact authority to designate the Russian private military company Wagner as a transnational criminal organization."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That is a fascinating cross-over between state proxy conflict and organized crime. But the report also points out some serious friction within the US interagency process. For instance, the case of the Rosenthal family in Honduras."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That case is such a telling example of how sanctions can collide with diplomacy. In Honduras, the US Treasury moved forward with Kingpin designations against the powerful Rosenthal family based on a DEA investigation. But they did it without properly consulting the local US embassy. When the ambassador found out, they warned that designating the family would immediately shutter Banco Continental, a major Honduran bank, threatening economic stability and potentially triggering more migration. It shows what happens when law enforcement goals override broader foreign policy strategy."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Because the DEA is laser-focused on winning criminal indictments and building prosecutorial cases, whereas State and USAID are looking at overall country stability. What is the actual evidentiary standard for an OFAC designation in the US?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "It is much lower than a criminal court. OFAC only requires a reasonable cause to believe that the target is involved in proscribed activity. Former officials told the researchers that the government just has to show the conduct is actually happening and that the action is not arbitrary. Getting on the Specially Designated Nationals list happens through an administrative process, and getting off it is notoriously difficult. As one former Treasury official put it to the authors, you do not get removed for nothing; when someone gets de-listed, it is often because they cooperated and talked."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Now let us shift to the United Nations, because the UN operates in a completely different universe. While the US relies on thematic regimes and presidential orders, the UN Security Council is fundamentally grounded in Chapter VII of the UN Charter, focusing on threats to international peace and security."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Thirty out of the thirty-one sanctions regimes created by the UN since 1968 have been country-specific. The only thematic one is the ISIL and al-Qaeda regime. There has been talk about a thematic UN regime for organized crime, but the report notes it has never moved forward."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "So how did criminal syndicates end up on the UN radar at all?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "It crept in through conflict financing. The authors include a striking statistic: in 2022, fifty-five percent of UN Security Council resolutions mentioned illicit markets, and twenty-two percent explicitly cited organized crime actors. It started with natural resources: diamonds and timber in Liberia and Sierra Leone, then minerals in the Democratic Republic of Congo. At first, you had to prove a criminal actor was directly financing an armed group or acting as a conflict spoiler."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Then came what the report calls a watershed moment in the mid-2010s."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yes. Starting with Libya in 2015, under Resolution 2213, the Security Council authorized sanctions for illicit exploitation of crude oil or natural resources, mentioning support to armed groups or criminal networks. In 2016, the DRC regime added natural resources including gold and explicitly added wildlife and wildlife products for the first time. And then in October 2022, the Council passed Resolution 2653 on Haiti."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "The Haiti regime is remarkable because it actually identified criminal gangs as the primary threat to the country's peace and stability in their own right, authorizing sanctions for arms trafficking, kidnapping, migrant smuggling, and drug trafficking."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Even with severe geopolitical polarization between the permanent five members, the Council agreed that gangs were tearing the country apart. But here is the catch: despite all these expanded criteria, actual UN designations of criminals remain very few."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Why is that bottleneck so severe at the UN?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Because every designation requires consensus among all fifteen members of the Sanctions Committee. A single member can place a hold or block a name. The report details how Russia and China have historically argued that crime is an internal domestic matter outside the Security Council's mandate. And sometimes Western nations block designations for commercial reasons. For example, in 2010, the UK blocked a US proposal to sanction two Somali pirates because British maritime interests were terrified it would make paying ransoms to free hijacked ships illegal under sanctions laws."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That is an incredible detail. And the report also highlights the vulnerability of the UN panels of experts, who gather the actual ground-level evidence for these committees. They work on one-year mandates, they do not even have standard UN staff protections like the blue laissez-passer passport, and member states routinely block the reappointment of experts when their investigations hit too close to home."
+    },
+    {
+      "speaker": "Maya",
+      "text": "In fact, in the Central African Republic, an entire panel of experts was blocked from reappointment after pursuing sensitive investigations. So the investigative arm at the UN is constantly working under political and physical precarity."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Now let us turn to Europe. The EU and post-Brexit UK present another interesting model. The EU calls them restrictive measures. How does Brussels approach this?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The EU has operated in three waves. First, automatically implementing UN Security Council designations. Second, what is known as gold-plating or supplementary sanctions, where the EU takes an existing UN country regime and adds its own autonomous listings or broader criteria, like when it sanctioned a Libyan human smuggler in 2020. And third, purely autonomous EU regimes, including horizontal regimes like the 2019 cyberattacks regime and the 2020 Global Human Rights Sanctions Regime."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That 2020 human rights regime explicitly includes trafficking in human beings and abuses by migrant smugglers. But has the EU actually used it against human traffickers?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Not yet. As of the report's publication, zero human traffickers had been designated under that framework. The report explains that the EU faces two major institutional hurdles. The first is intelligence sharing: member states do not trust the EU system to protect sensitive classified intelligence from leaking, so EU packages rely almost exclusively on open-source material. And second, the Court of Justice of the European Union exercises strict judicial review."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Following the famous Kadi II ruling, which set the standard that designations must have a sufficiently solid factual basis."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Precisely. Because wealthy targets can hire top European lawyers to challenge designations before the CJEU, EU working groups like RELEX get extremely conservative. They scrub packages down to the nitty-gritty of every word so they do not risk an embarrassing courtroom defeat. That slows things down dramatically compared to OFAC."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And what about the UK after Brexit? When London left the EU, it had to build its own independent sanctions machinery under the 2018 Sanctions and Anti-Money Laundering Act, or SAMLA."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. SAMLA allowed the UK to roll over thirty EU regimes, but it also let them create autonomous regimes, like the Global Human Rights regulations in 2020 and the Global Anti-Corruption Sanctions Regulations in 2021. The UK legal standard is reasonable grounds to suspect, which sits somewhere between the US and the EU. And SAMLA allows for closed court procedures, so sensitive intelligence can be reviewed by judges without being exposed publicly."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And the UK was relatively quick to designate under its anti-corruption regime early on, but the report points out that the momentum stalled. Why?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Two big reasons: domestic political turnover in London, with sanctions activity dropping after a foreign secretary change in early 2022, and then the full-scale invasion of Ukraine. Russia sucked up almost all the administrative bandwidth of the UK's Office of Financial Sanctions Implementation and the foreign office. The UK issued hundreds of designations against Russian oligarchs and corrupt elites, but general non-Russia organized crime designations took a back seat, with only thirty-five designations under the anti-corruption regime as of June 2023, compared to ninety-one under human rights."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "When you step back and look at the whole picture across the US, UN, EU, and UK, what are the central systemic problems the report identifies?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "There are several crucial ones. First, there is widespread public confusion. Governments often announce sanctions with rhetoric that sounds like a criminal indictment, but sanctions are foreign policy tools based on political interests and risk management, not judicial determinations of guilt. Second, country-based regimes are structurally ill-suited for modern organized crime. If you sanction drug traffickers or fuel smugglers in one country, they simply displace their operations across the border into a neighbouring state. Third, de-listing across all jurisdictions remains broken, slow, and opaque, which destroys the behavioral change incentive that sanctions are supposed to foster."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "If a target believes they can never get off the list even if they change their conduct, the sanction loses its coercive leverage. <short pause> So what does GI-TOC recommend we do about this?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Their recommendations are grouped into design, process, and post-designation phases. On design, they urge governments and the UN to establish typology-focused thematic regimes, specific to human trafficking, environmental crime, or drug flows, rather than relying solely on single-country buckets. They also suggest experimenting with multi-country regional regimes to counter displacement."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "And they propose a dedicated organized crime focal point, like a national coordinator or czar, to ensure sanctions are not drafted in a silo apart from diplomacy and law enforcement."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yes, exactly. On the process side, they call for formalizing information-sharing across allied jurisdictions and expanding the role of civil society and private sector data. NGOs have provided crucial dossiers under Global Magnitsky, and banks hold vital transaction data. And for the UN, they recommend extending expert panel mandates from one year to multi-year terms, while giving investigators proper institutional protections."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "There is also a really bold idea in there about confiscated assets."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yes. As international debate grows around seizing frozen assets, the authors argue that if assets are confiscated from transnational criminals, that money should not stay in Western treasuries. It should be returned through well-regulated, harm-based programs to the affected communities and countries where the illicit networks actually operated, funding local law enforcement, regulatory bodies, and development."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That would certainly counter the criticism that targeted sanctions are just a unilateral tool deployed by the Global North against the Global South."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Completely. And finally, they stress investing heavily in transparent de-listing mechanisms, including exploring an expansion of the UN Ombudsperson model beyond the al-Qaeda regime to other sanctions regimes."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "So as we look ahead, what should listeners be watching for?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Watch whether the EU actually amends its human rights regime to incorporate corruption and organized crime, which was signaled for 2023. Watch how the UN Haiti regime develops and whether that becomes a precedent for other gang-dominated conflict zones. And look for whether Western governments can coordinate their evidentiary standards so that a designation in Washington or London can hold up against legal challenges in Brussels."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Sanctions against organized crime are clearly here to stay, but moving from symbolic political gestures to a coordinated, strategic disruption tool is going to require fixing these structural plumbing issues. A really illuminating report."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Absolutely. That was Convergence Zone from the Global Initiative Against Transnational Organized Crime. We will be back soon with another deep dive. Thanks for listening."
+    }
+  ]
+}
