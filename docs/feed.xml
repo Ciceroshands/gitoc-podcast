@@ -6,13 +6,53 @@
     <atom:link href="https://ciceroshands.github.io/gitoc-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:59:19 +0000</lastBuildDate>
     <itunes:author>Private feed</itunes:author>
     <itunes:summary>Automatic two-host audio briefings on new reports from the Global Initiative Against Transnational Organized Crime. Unofficial, AI-generated, private feed.</itunes:summary>
     <itunes:image href="https://ciceroshands.github.io/gitoc-podcast/cover.png"/>
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Justice on the Line: Western Balkans Judiciary and Anti-Corruption</title>
+      <description>Maya and Daniel break down the latest GI-TOC report examining the integrity and independence of the judiciary and anti-corruption agencies across the Western Balkans. They explore the systemic grip of organized corruption, notable case studies of judicial compromise, and the institutional reforms required for genuine accountability.
+
+Original report: https://globalinitiative.net/analysis/serbia-state-capture-reform/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel break down the latest GI-TOC report examining the integrity and independence of the judiciary and anti-corruption agencies across the Western Balkans. They explore the systemic grip of organized corruption, notable case studies of judicial compromise, and the institutional reforms required for genuine accountability.
+
+Original report: https://globalinitiative.net/analysis/serbia-state-capture-reform/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/serbia-state-capture-reform/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/serbia-state-capture-reform/</guid>
+      <pubDate>Wed, 23 Dec 2026 11:54:01 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261223-ebcbe2/2026-12-23-can-serbia-break-the-cycle-of-state-capture.mp3" length="8225601" type="audio/mpeg"/>
+      <itunes:duration>0:17:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Inside GI-TOC's Whistleblowing Framework</title>
+      <description>Maya and Daniel unpack the newly published Whistleblowing policy document from the Global Initiative Against Transnational Organized Crime. They examine how the organization structures internal accountability, protects reporting sources, and handles allegations of misconduct across its global operations.
+
+Original report: https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</description>
+      <itunes:summary>Maya and Daniel unpack the newly published Whistleblowing policy document from the Global Initiative Against Transnational Organized Crime. They examine how the organization structures internal accountability, protects reporting sources, and handles allegations of misconduct across its global operations.
+
+Original report: https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/
+
+AI-generated audio summary for private listening. Not produced or endorsed by GI-TOC.</itunes:summary>
+      <link>https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/</link>
+      <guid isPermaLink="false">https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/</guid>
+      <pubDate>Wed, 23 Dec 2026 11:59:09 +0000</pubDate>
+      <enclosure url="https://github.com/Ciceroshands/gitoc-podcast/releases/download/ep-20261223-97a58d/2026-12-23-inside-south-africa-s-emerging-grey-market-for-wei.mp3" length="6588429" type="audio/mpeg"/>
+      <itunes:duration>0:13:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Targeting the Syndicates: How Sanctions Went After Organized Crime</title>
       <description>Maya and Daniel explore a major report from the Global Initiative Against Transnational Organized Crime on the global evolution of targeted sanctions against criminal networks. They break down how tools originally built for rogue states became weapons against cartels, gangs, and corrupt elites across the US, UN, EU, and UK, and why the system is straining under its own legal and political weight.

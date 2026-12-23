@@ -31,6 +31,8 @@
     "https://globalinitiative.net/analysis/myanmar-rare-earth-mining-red-panda-trade/",
     "https://globalinitiative.net/analysis/organized-crime-along-the-lobito-corridor/",
     "https://globalinitiative.net/analysis/organized-crime-critical-minerals-central-africa/",
+    "https://globalinitiative.net/analysis/serbia-state-capture-reform/",
+    "https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/",
     "https://globalinitiative.net/analysis/the-business-of-war-illicit-economies-sahel/",
     "https://globalinitiative.net/analysis/the-fall-of-port-au-prince/",
     "https://globalinitiative.net/analysis/waste-and-pollution-crime-europe/",
@@ -41,7 +43,5 @@
     "https://globalinitiative.net/announcements/eco-solve-mid-project-evaluation-report/",
     "https://globalinitiative.net/announcements/usp-gitoc-academic-cooperation/"
   ],
-  "failures": {
-    "https://globalinitiative.net/analysis/south-africa-weight-loss-injections-grey-market/": 1
-  }
+  "failures": {}
 }
